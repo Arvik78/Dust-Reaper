@@ -17,7 +17,7 @@ Dust Reaper recovers Bitcoin stuck in old **1-of-N bare-multisig outputs**. Coun
 4. **Verify.** It independently decodes a signed raw transaction and checks every input, every output, the destination address, the fee rate, and each signature.
 5. **Broadcast and cleanup guide.** It gives plain steps to broadcast from the terminal to `https://mempool.space/api/tx`, confirm the TXID, and clean up afterward.
 
-6. **Optional donation.** At the very end, users can donate if they want to. The signing kit also has an opt-in `--donate` flag, which is off by default.
+6. **Optional donation.** At the very end, there's one short line where users can donate if they want to. The signing kit never adds a donation.
 
 ## Donate
 
