@@ -48,6 +48,10 @@ Core features:
   - Confirm the returned TXID on mempool.space
   - Opsec cleanup checklist (overwrite clipboard, clear clipboard history / Win+V Clear all, close terminal, delete script and hex files, empty Recycle Bin/Trash)
 
+6. Optional Donation
+- At the very end, after broadcast and cleanup, show one small, no-pressure "Donate (optional)" card with the developer's BTC address 15dx2KbwKxppVjJYvXrK6pCwnQeqat71ZA, a copy button, and a QR code. Never block or gate anything on it.
+- The kit generator offers an opt-in donation amount (default 0) that adds a second output to that address; the generated script shows it in its summary and asks y/N before signing.
+
 Design & UX:
 - Clean, dark, high-trust Bitcoin utility aesthetic with sharp typography and zero clutter.
 - Clear step-by-step workflow: Scan -> Safety Check -> Generate Offline Kit -> Verify Signed Tx -> Broadcast & Cleanup.

@@ -17,6 +17,12 @@ Dust Reaper recovers Bitcoin stuck in old **1-of-N bare-multisig outputs**. Coun
 4. **Verify.** It independently decodes a signed raw transaction and checks every input, every output, the destination address, the fee rate, and each signature.
 5. **Broadcast and cleanup guide.** It gives plain steps to broadcast from the terminal to `https://mempool.space/api/tx`, confirm the TXID, and clean up afterward.
 
+6. **Optional donation.** At the very end, users can donate if they want to. The signing kit also has an opt-in `--donate` flag, which is off by default.
+
+## Donate
+
+If Dust Reaper helped you, you can send an optional donation to `15dx2KbwKxppVjJYvXrK6pCwnQeqat71ZA`.
+
 ## Hard rules
 
 - Dust Reaper never asks for or accepts seed phrases, private keys, or passwords.
